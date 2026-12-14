@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 *.log
 ngrok.exe
+chat_evaluation_log.txt

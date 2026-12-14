@@ -1,0 +1,11 @@
+streamlit
+streamlit-autorefresh
+openai
+pydantic
+python-dotenv
+kiwipiepy
+scikit-learn==1.9.0
+joblib
+numpy
+pandas
+pypdf
