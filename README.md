@@ -67,14 +67,14 @@ ShieldChat_SC/
 ├── censor_runtime_interface.py   # 모델 로드·추론 인터페이스, 첨부 파일 텍스트 추출
 ├── censor_ensemble_model.py      # ML(SGD) + DL(SVD·MLP) 앙상블 정의 (모델 로드에 필요)
 ├── censor_adapter.py             # 앱과 LLM 검토 모듈 연결
-├── llm_censor_3.py               # LLM 2차 검토·핀셋 마스킹
+├── llm_censor_3.py               # LLM 2차 검토·핀셋 마스킹 (gpt-4o)
 ├── llm_masking_extension.py      # LLM 프롬프트용 라벨 정의
-├── build_llm_payload.py          # LLM 검토 요청 구성
-├── llm_review_masker.py
 ├── label_mapping.py              # 세부 라벨 → ShieldChat 대표 라벨 매핑
-├── pii_masker.py                 # 형식 기반 span 탐지·마스킹
 ├── config_1.py                   # 환경 변수 로드
-├── streamlit_integration_example.py
+├── build_llm_payload.py          # (앱에서 쓰지 않음) LLM 검토 요청 구성 참고 코드
+├── llm_review_masker.py          # (앱에서 쓰지 않음) 이전 버전 참고 코드
+├── pii_masker.py                 # (앱에서 쓰지 않음) 형식 기반 span 탐지·마스킹 참고 코드
+├── streamlit_integration_example.py  # 앱 연동 예시
 ├── test_llm_logic.py             # LLM 검토 로직 점검 스크립트
 ├── final_censor_model_kiwi.joblib  # 학습된 앙상블 모델
 ├── dict_vectorizer_kiwi.pkl      # 학습된 DictVectorizer
@@ -126,6 +126,6 @@ streamlit run app10.1.py
 
 | 파트 | 역할 | 담당 |
 |---|---|---|
-| Frontend | Streamlit 메신저 UI, 로그인·알림·피드백 화면 | 김준영, 안병현 |
-| Data | 데이터 수집·라벨 정리·전처리, Feature Engineering | 김도율, 김미진 |
-| ML/DL/LLM | Rule Filter, Token Classifier, LLM Context Review, Policy Engine | 신선빈, **김민혁**, 송승준, 정서윤 |
+| Frontend | Streamlit 메신저 UI, 로그인·알림·피드백 화면 | 김\*\*, 안\*\* |
+| Data | 데이터 수집·라벨 정리·전처리, Feature Engineering | 김\*\*, 김\*\* |
+| ML/DL/LLM | Rule Filter, Token Classifier, LLM Context Review, Policy Engine | 신\*\*, **김민혁**, 송\*\*, 정\*\* |
